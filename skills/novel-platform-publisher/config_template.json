@@ -1,0 +1,45 @@
+{
+  "platforms": {
+    "qidian": {
+      "enabled": false,
+      "username": "your_qidian_username",
+      "password": "your_qidian_password",
+      "api_key": "",
+      "custom_settings": {
+        "auto_timing": false,
+        "timing_hours": [],
+        "word_count_check": true
+      }
+    },
+    "zhangyue": {
+      "enabled": false,
+      "username": "your_zhangyue_username",
+      "password": "your_zhangyue_password",
+      "api_key": "",
+      "custom_settings": {
+        "auto_timing": false,
+        "timing_hours": [],
+        "word_count_check": true
+      }
+    },
+    "weixin_reading": {
+      "enabled": false,
+      "username": "your_weixin_username",
+      "password": "your_weixin_password",
+      "api_key": "",
+      "custom_settings": {
+        "auto_timing": false,
+        "timing_hours": [],
+        "word_count_check": true
+      }
+    }
+  },
+  "default_settings": {
+    "request_interval": 2,
+    "retry_times": 3,
+    "retry_delay": 5,
+    "chapter_validation": true,
+    "backup_enabled": true,
+    "backup_path": "./backups"
+  }
+}

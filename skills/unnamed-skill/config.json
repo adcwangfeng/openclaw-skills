@@ -1,0 +1,65 @@
+{
+  "name": "技能推荐引擎",
+  "id": "skill-recommendation-engine",
+  "version": "2.0.0",
+  "description": "智能技能推荐系统，根据用户场景自动推荐最合适的技能方案，并支持自动打包、安全配置管理和GitHub托管",
+  "enabled": true,
+  "dependencies": [
+    "node.js",
+    "git",
+    "npm"
+  ],
+  "settings": {
+    "maxQuestions": 10,
+    "matchThreshold": 0.7,
+    "enableSmartSuggestions": true,
+    "defaultTimeout": 30000,
+    "supportedCategories": [
+      "automation",
+      "data",
+      "communication",
+      "monitoring",
+      "management",
+      "integration",
+      "general"
+    ],
+    "security": {
+      "enableConfigEncryption": true,
+      "enableSensitiveDataProtection": true,
+      "allowedExternalServices": [
+        "github.com",
+        "api.openai.com"
+      ]
+    },
+    "packaging": {
+      "enableStandardization": true,
+      "includeTests": true,
+      "includeDocs": true,
+      "npmCompliant": true
+    }
+  },
+  "endpoints": {
+    "recommend": "/api/skill/recommend",
+    "package": "/api/skill/package",
+    "upload": "/api/skill/upload",
+    "status": "/api/skill/status",
+    "config": "/api/skill/config"
+  },
+  "permissions": [
+    "skills:create",
+    "skills:manage",
+    "github:access",
+    "config:modify"
+  ],
+  "metadata": {
+    "category": "automation",
+    "complexity": "high",
+    "estimatedTime": "5 minutes",
+    "tags": [
+      "recommendation",
+      "automation",
+      "packaging",
+      "github"
+    ]
+  }
+}

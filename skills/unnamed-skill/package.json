@@ -1,0 +1,35 @@
+{
+  "name": "openclaw-skill-recommendation-engine",
+  "version": "2.1.0",
+  "description": "Intelligent skill recommendation system for OpenClaw with secure config management and standardized skill packages",
+  "main": "index.js",
+  "bin": {
+    "skill-recommendation-engine": "./cli.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test_enhanced_system.js",
+    "setup": "node setup_config.js",
+    "lint": "eslint ."
+  },
+  "keywords": [
+    "openclaw",
+    "skills",
+    "recommendation",
+    "automation",
+    "security",
+    "standardization",
+    "cli"
+  ],
+  "author": "OpenClaw",
+  "license": "MIT",
+  "dependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/adcwangfeng/skill-recommendation-engine.git"
+  },
+  "bugs": {
+    "url": "https://github.com/adcwangfeng/skill-recommendation-engine/issues"
+  },
+  "homepage": "https://github.com/adcwangfeng/skill-recommendation-engine#readme"
+}

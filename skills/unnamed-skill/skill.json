@@ -1,0 +1,25 @@
+{
+  "name": "skill-recommendation-engine",
+  "title": "技能推荐引擎",
+  "description": "智能技能推荐系统，根据用户场景自动推荐最合适的3个技能方案，并支持自动打包和GitHub托管",
+  "version": "2.1.0",
+  "author": "OpenClaw",
+  "license": "MIT",
+  "runtime": "node",
+  "entry": "index.js",
+  "tags": ["ai", "cli", "recommendation", "automation", "skill-generation"],
+  "commands": [
+    {
+      "name": "recommend",
+      "description": "根据描述推荐最合适的技能方案"
+    },
+    {
+      "name": "generate",
+      "description": "生成标准化技能包"
+    },
+    {
+      "name": "upload",
+      "description": "上传技能包到GitHub"
+    }
+  ]
+}

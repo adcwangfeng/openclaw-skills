@@ -1,0 +1,37 @@
+{
+  "platforms": {
+    "qidian": {
+      "enabled": true,
+      "username": "15601725432",
+      "password": "CxdeJhVu.wY9JX8",
+      "custom_settings": {
+        "auto_timing": false,
+        "timing_hours": [
+          9,
+          15,
+          21
+        ],
+        "word_count_check": true
+      }
+    },
+    "zhangyue": {
+      "enabled": false,
+      "username": "YOUR_ZHANGYUE_USERNAME",
+      "password": "YOUR_ZHANGYUE_PASSWORD",
+      "custom_settings": {
+        "auto_timing": false,
+        "timing_hours": [
+          9,
+          15,
+          21
+        ],
+        "word_count_check": true
+      }
+    }
+  },
+  "default_settings": {
+    "request_interval": 3,
+    "retry_times": 3,
+    "retry_delay": 5
+  }
+}
